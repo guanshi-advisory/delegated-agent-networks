@@ -6,8 +6,8 @@ DOI: [10.5281/zenodo.25608357](https://doi.org/10.5281/zenodo.25608357)
 
 白皮书 V2.0.1 中文定稿与英文全译本，及其实证工件（协议、实验报告、数据样例、工具脚本）的公开发布包。
 
-- 中文：`whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md` / `.pdf`
-- English: `whitepaper/whitepaper_en_V2.0.1_2026-12-24.md` / `.pdf`
+- 中文：[在线正文](whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md) · [PDF](whitepaper/whitepaper_zh_V2.0.1_2026-12-24.pdf)
+- English: [Full text](whitepaper/whitepaper_en_V2.0.1_2026-12-24.md) · [PDF](whitepaper/whitepaper_en_V2.0.1_2026-12-24.pdf)
 - 两版如有歧义，以中文为准（In case of discrepancy, the Chinese text governs）。
 
 ## 这份白皮书说什么
