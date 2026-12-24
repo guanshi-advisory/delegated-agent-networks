@@ -5,6 +5,7 @@ title: "Delegated Agent Networks: Theoretical Foundations for Verifiable, Outcom
 note: "中文题名：委托式智能体网络：可验证、结果驱动式智能体协作的理论基础。中英文两版同步发布；如有歧义，以中文版为准（In case of discrepancy, the Chinese text governs）。"
 version: "2.0.1"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25608357"
 license: "CC-BY-4.0"
 authors:
   - name: "Guanshi Advisory"

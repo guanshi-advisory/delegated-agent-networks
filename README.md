@@ -2,6 +2,8 @@
 
 Guanshi Advisory&nbsp;&nbsp;|&nbsp;&nbsp;**GSA**
 
+DOI: [10.5281/zenodo.25608357](https://doi.org/10.5281/zenodo.25608357)
+
 白皮书 V2.0.1 中文定稿与英文全译本，及其实证工件（协议、实验报告、数据样例、工具脚本）的公开发布包。
 
 - 中文：`whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md` / `.pdf`
@@ -27,7 +29,7 @@ Guanshi Advisory&nbsp;&nbsp;|&nbsp;&nbsp;**GSA**
 ```
 README.md                     本文件
 CHANGELOG.md                  修订记录（对外版）
-CITATION.cff                  引用元数据
+CITATION.cff                  引用元数据（含 DOI）
 LICENSE                       文档、报告、协议文本：CC BY 4.0
 LICENSE-CODE                  配套代码：MIT
 whitepaper/                   白皮书正文（中英 Markdown + PDF）与 APA 文献表
