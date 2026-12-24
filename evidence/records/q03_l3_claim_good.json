@@ -1,0 +1,93 @@
+{
+ "go_live_date": "2026-12-01",
+ "conjunction": "all_three",
+ "metrics": [
+  {
+   "canonical": "containment",
+   "definition": "AI 独立解决且未转人工的会话占比（口径：Explore containment_v3）",
+   "source": {
+    "system": "Zendesk",
+    "export": "Explore 报表 q03_v1",
+    "permission_owner": "P 的客服主管 王XX"
+   },
+   "direction": "up",
+   "threshold": "+8pp",
+   "baseline_window": {
+    "start": "2026-10-01",
+    "end": "2026-11-15",
+    "min_sample": 400
+   },
+   "post_window": {
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "min_sample": 400
+   },
+   "owner": "王XX",
+   "query_commitment": "sha256:9f2c…（上线前承诺的查询口径）"
+  },
+  {
+   "canonical": "csat",
+   "definition": "工单关闭后满意度调查均分（5 分制）",
+   "source": {
+    "system": "Zendesk",
+    "export": "Explore 报表 q03_v1",
+    "permission_owner": "P 的客服主管 王XX"
+   },
+   "direction": "not_down",
+   "threshold": 0,
+   "baseline_window": {
+    "start": "2026-10-01",
+    "end": "2026-11-15",
+    "min_sample": 400
+   },
+   "post_window": {
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "min_sample": 400
+   },
+   "owner": "王XX",
+   "query_commitment": "sha256:9f2c…（上线前承诺的查询口径）",
+   "response_rate_floor": 0.15
+  },
+  {
+   "canonical": "abandonment_distribution",
+   "definition": "放弃会话的原因分布",
+   "source": {
+    "system": "Zendesk",
+    "export": "Explore 报表 q03_v1",
+    "permission_owner": "P 的客服主管 王XX"
+   },
+   "direction": "up",
+   "threshold": "+5pp",
+   "baseline_window": {
+    "start": "2026-10-01",
+    "end": "2026-11-15",
+    "min_sample": 400
+   },
+   "post_window": {
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "min_sample": 400
+   },
+   "owner": "王XX",
+   "query_commitment": "sha256:9f2c…（上线前承诺的查询口径）",
+   "operationalization": {
+    "sub_metric": "放弃原因=自行解决/已找到答案的占比",
+    "direction": "up",
+    "threshold": "+5pp"
+   }
+  }
+ ],
+ "claim_text": "上线后 12 月窗口内，containment 与自行解决类放弃占比上升、CSAT 未降",
+ "claim_id": "L3-2026-001",
+ "principal": "P（某电商公司，客服 12 人，月咨询约 4k）",
+ "vendor": {
+  "legal_name": "XX 智能科技有限公司",
+  "contact": "李XX"
+ },
+ "go_live_evidence": {
+  "type": "部署记录",
+  "ref": "发布单 REL-2026-1201",
+  "at": "2026-12-01T10:00+08:00"
+ }
+}

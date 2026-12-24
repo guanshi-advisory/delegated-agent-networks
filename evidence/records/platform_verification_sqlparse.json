@@ -1,0 +1,80 @@
+{
+ "repo_commits": "1",
+ "falsifiability": {
+  "f2p": "40 failed in 0.09s",
+  "ok": true,
+  "heldout": "38 failed in 0.10s"
+ },
+ "satisfiability": {
+  "f2p": "40 passed in 0.08s",
+  "both": "78 passed in 0.13s",
+  "ok": true
+ },
+ "reversibility": {
+  "f2p": "40 failed in 0.09s",
+  "ok": true
+ },
+ "p2p": {
+  "declared": 502,
+  "files": 10,
+  "collected": 509,
+  "failing_at_base": 4,
+  "phantom": [],
+  "not_passing": [],
+  "overlap": [],
+  "ok": true
+ },
+ "coverage": {
+  "per_criterion": {
+   "C1_dml": {
+    "f2p": 6,
+    "heldout": 5
+   },
+   "C2_ddl": {
+    "f2p": 7,
+    "heldout": 5
+   },
+   "C3_dcl": {
+    "f2p": 2,
+    "heldout": 2
+   },
+   "C4_cte": {
+    "f2p": 2,
+    "heldout": 2
+   },
+   "C5_order": {
+    "f2p": 4,
+    "heldout": 3
+   },
+   "C6_tzcast": {
+    "f2p": 1,
+    "heldout": 1
+   },
+   "C7_any_statement": {
+    "f2p": 6,
+    "heldout": 6
+   },
+   "C8_case_values": {
+    "f2p": 4,
+    "heldout": 4
+   },
+   "C9_scope": {
+    "f2p": 5,
+    "heldout": 6
+   },
+   "C10_combination": {
+    "f2p": 3,
+    "heldout": 4
+   }
+  },
+  "sum_f2p": 40,
+  "sum_heldout": 38,
+  "ok": true
+ },
+ "receipts": {
+  "fact_based": 3,
+  "receipts": 7,
+  "missing": [],
+  "ok": true
+ }
+}

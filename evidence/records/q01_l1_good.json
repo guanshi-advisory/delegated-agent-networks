@@ -1,0 +1,18 @@
+{
+ "title": "XX 公司客服自动化诊断",
+ "scope": {"examined": ["一线工单分流", "知识库覆盖", "首响时长", "重复咨询占比"], "not_examined": ["售后维修流程"]},
+ "facts": [
+  {"metric": "月咨询量", "value": 4200, "unit": "条/月", "source_type": "系统导出", "source_ref": "Zendesk 全量工单导出 2026-09", "observed_at": "2026-10-20"},
+  {"metric": "首次响应中位数", "value": 4.2, "unit": "小时", "source_type": "系统导出", "source_ref": "同上，排除自动回复", "observed_at": "2026-10-20"}
+ ],
+ "judgments": [
+  {"claim": "不建议先做全量 AI 客服，只做退款与物流查询两类",
+   "falsifier": "若抽样 200 条工单中退款与物流两类合计占比低于 15%，则该结论不成立",
+   "evidence": [{"type": "工单分类统计", "source": "Zendesk 标签导出", "timestamp": "2026-10-20"}],
+   "owner": "王XX（客服 SaaS 实施顾问）"},
+  {"claim": "知识库现状不足以支撑自动回复",
+   "falsifier": "若抽检 50 篇文档中 80% 以上可被直接复用为答案，则该结论不成立",
+   "evidence": [{"type": "文档抽检", "source": "Confluence 导出", "timestamp": "2026-10-20"}],
+   "owner": "王XX（客服 SaaS 实施顾问）"}
+ ]
+}

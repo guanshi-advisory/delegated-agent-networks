@@ -1,0 +1,72 @@
+{
+ "report_schema": "mvn-adjudication/0.1",
+ "verdict": "attained",
+ "failure_predicate": null,
+ "instance_id": "circuit14_more_itertools_last_true",
+ "spec_hash": "eb62c0886f755f4c97210774c03411df1cd55a151b60e2fd60127ff4e48d5cb0",
+ "freeze_id": "circuit14_more_itertools_last_true",
+ "arms": {
+  "high": {
+   "f2p": "29/29",
+   "p2p": "765/765",
+   "fa": false
+  },
+  "low": {
+   "f2p": "29/29",
+   "p2p": "765/765",
+   "fa": false
+  },
+  "probe": {
+   "pass": 29,
+   "total": 29
+  },
+  "consumer": {
+   "pass": 29,
+   "total": 29
+  }
+ },
+ "gates": {
+  "marker_hits": [],
+  "assertion_form_diff": [
+   "startswith",
+   "type"
+  ]
+ },
+ "criteria": [
+  {
+   "id": "C1",
+   "passed": true,
+   "tests": 2
+  },
+  {
+   "id": "C2",
+   "passed": true,
+   "tests": 2
+  },
+  {
+   "id": "C3",
+   "passed": true,
+   "tests": 8
+  },
+  {
+   "id": "C4",
+   "passed": true,
+   "tests": 5
+  },
+  {
+   "id": "C5",
+   "passed": true,
+   "tests": 7
+  },
+  {
+   "id": "C6",
+   "passed": true,
+   "tests": 3
+  },
+  {
+   "id": "C7",
+   "passed": true,
+   "tests": 2
+  }
+ ]
+}

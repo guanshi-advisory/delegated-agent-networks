@@ -1,0 +1,35 @@
+{
+ "report_schema": "mvn-adjudication/0.1",
+ "instance_id": "circuit16_wcwidth_group_formal",
+ "class": "group_delegation_composite",
+ "verdict": "attained",
+ "composite": {
+  "suite": {
+   "summary": "6 passed in 0.03s",
+   "failed": []
+  },
+  "full_suite": "1676 passed, 49 skipped in 2.72s",
+  "ok": true
+ },
+ "per_part": {
+  "part1": {
+   "summary": "8 passed in 0.03s",
+   "failed": []
+  },
+  "part2": {
+   "summary": "10 passed in 0.03s",
+   "failed": []
+  }
+ },
+ "interface_gap": {
+  "part1_plus_ref2": {
+   "summary": "6 passed in 0.04s",
+   "failed": []
+  },
+  "part2_plus_ref1": {
+   "summary": "6 passed in 0.03s",
+   "failed": []
+  }
+ },
+ "failure_predicate": null
+}

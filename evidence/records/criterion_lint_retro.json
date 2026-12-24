@@ -1,0 +1,114 @@
+[
+ {
+  "circuit": "_circuit",
+  "tests": 25,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuit2",
+  "tests": 18,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuit3",
+  "tests": 12,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\blinker",
+  "tests": 14,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\colorama",
+  "tests": 8,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\itsdangerous",
+  "tests": 18,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\more_itertools",
+  "tests": 8,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\more_itertools_capability",
+  "tests": 29,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\sqlparse",
+  "tests": 78,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\tabulate",
+  "tests": 8,
+  "hard": 0,
+  "info": 5,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\tenacity",
+  "tests": 18,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\wcwidth",
+  "tests": 24,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\wcwidth_group",
+  "tests": 15,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\wcwidth_group2",
+  "tests": 24,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\wcwidth_skew",
+  "tests": 15,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ },
+ {
+  "circuit": "_circuits\\wcwidth_skew2",
+  "tests": 11,
+  "hard": 0,
+  "info": 0,
+  "kinds": {}
+ }
+]

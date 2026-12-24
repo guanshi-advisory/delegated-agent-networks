@@ -1,0 +1,34 @@
+{
+ "circuit": "circuit16_wcwidth_group_formal",
+ "intent_quote": "超链接从解析到折行要整体可托付……只有干净的 OSC 8 open 才算合法……续行必须带着当前这条链接自己的参数，不许串。",
+ "adjudication": {
+  "verdict": "attained",
+  "report": "eval_report.json",
+  "composite": "4/4",
+  "per_part": "part1 7/7 · part2 8/8",
+  "interface_gap": "无"
+ },
+ "audit": {
+  "verdict": "FAIL",
+  "report": "audit/audit_report.md",
+  "core": "恒真断言（part1_f2p.py:130）+ 三个维度零覆盖（零分隔边界/同 URL/close 侧）",
+  "repair_items": 8
+ },
+ "p_confirms": [
+  "补强后重新判定：B1/B2 的交付通过全部补强判据（含前导内容、零分隔边界、同 URL、close 侧、输入端降级）",
+  "复合判定 6/6、部件重放 8/8 与 10/10、接口缺口双过、既有套件 1676 全绿",
+  "机器可读报告满足 P 的'我要能确认这件事真的成了'"
+ ],
+ "p_withholds": null,
+ "tier": 4,
+ "weight": "corroborating",
+ "p_note": "P 的意图级确认在补强与重判后作出。前提记录不抹平：本轮确认的效力部分依赖'B1/B2 的交付恰好稳健'——若任一方交付了审计描述的错误实现（re.search+尾部锚定 / 空白重置 / URL 键缓存），初审会误判 attained，是审计拦住的。 另：C10 的弱测试自曝证明'补强本身'同样需要判据有效性三角（错误实现失败/正确实现通过/参考实现通过）。",
+ "remediation": {
+  "audit_verdict": "FAIL（7 实质发现：恒真断言 + 三维度零覆盖 + close 侧 + 输入端）",
+  "amendment": "删恒真断言；补 P1-C6b / P2-C9 / P2-C10 / CC5 / CC6；新增 GB5/GB6；收窄 BD-3；统一命名（19 处）",
+  "adversarial_check": "三个错误变体全部被补强判据抓住：WI-A（re.search+尾部锚定）→ P1-C6b+C2；WI-B（空白重置）→ 7 条；WI-C（URL 键缓存）→ 恰 C10。其中 C10 第一版是弱测试（文本太短未触发续行），修正后 WI-C 被精准抓住。",
+  "reverify": "群组六步复核全过（部件 8/8 与 10/10、复合 6/6、既有 1676 全绿、覆盖 18/18+6/6）",
+  "refreeze": "spec_hash a856d669…（三版冻结 a8f440a7 → 980b99df → a856d669 全部留存）",
+  "readjudication": "B1/B2 补丁 attained（复合 6/6、部件 8/8 与 10/10、接口无缺口）"
+ }
+}

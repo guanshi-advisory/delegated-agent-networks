@@ -1,0 +1,21 @@
+{
+ "record_schema": "q01-dual-sign/0.1",
+ "doc_hash": "48af97ca705b2b7ec3064ac546c30c77858287b2dea2ad2a38c30506f6f73fb4",
+ "signatures": {
+  "principal": {
+   "role": "P（委托人）",
+   "public_key": "cd2689b29cb43fe613669916904c006206682d7e70421b080d947a6c1996e781",
+   "signature": "8f281b5536f496645be04ea97b8f34217200286e527d8da4da0e844f10b5d45b49fd542f44011492940b9826daf237699d11ecaa287474886c3eb9c502dab60d"
+  },
+  "vendor": {
+   "role": "实施方",
+   "public_key": "ff45543b7ea48f45a7e7dc7dcabf892f556473ef9cb9a9ca1c09edaff4564ab7",
+   "signature": "1cdb09304eab9c35fb642c9b557c168a2fb9f9bb40bff82ca6cd2f090f611695a0ac2e2f555249e3502afa0d10ecd0a2a9110895adc394b78e9db97993166302"
+  }
+ },
+ "signing_payload": {
+  "doc_hash": "48af97ca705b2b7ec3064ac546c30c77858287b2dea2ad2a38c30506f6f73fb4",
+  "action": "q01_l2_freeze"
+ },
+ "note": "真实交付中两把私钥分属 P 与实施方；此处为链路演示，公钥可独立复算"
+}

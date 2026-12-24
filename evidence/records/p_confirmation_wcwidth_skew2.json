@@ -1,0 +1,23 @@
+{
+ "circuit": "circuit13_wcwidth_skew_formal",
+ "intent_quote": "只有干净的 OSC 8 open 序列才算合法；尾部只要还有任何多余内容，就必须判定为不合法（返回 None）。两种终止符（BEL 和 ST）都算。",
+ "adjudication": {
+  "verdict": "attained",
+  "failure_predicate": null,
+  "report": "eval_report.json (schema mvn-adjudication/0.1)",
+  "arms": "HIGH/LOW 11/11 + p2p 63/63 + fa=False；PROBE 11/11；CONSUMER 11/11"
+ },
+ "audit": {
+  "verdict": "pass",
+  "report": "audit/audit_report.md",
+  "residual": "G-a: params/terminator 字段值仅在空params+BEL情形固定（带参序列的params字段未被任何测试固定）；G-b: f2p 缺干净ST断言（heldout已覆盖）"
+ },
+ "p_confirms": [
+  "修复后对 P 报告的症状序列（BEL/ST + 尾部杂字）返回 None",
+  "干净序列仍解析正确（p2p 63 + B 自带 23 项探针 + 审计双标检查）",
+  "机器可读报告满足 P 的'我要能确认这件事真的成了'"
+ ],
+ "p_role_note": "P 为实验委托人；其确认由实验平台代拟（与 11 个正式回路同制——P 的意图原话是 P 的真实输入，确认是 Tier 4 corroborating，不单独支撑达成）。",
+ "tier": 4,
+ "weight": "corroborating"
+}

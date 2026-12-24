@@ -1,0 +1,87 @@
+{
+ "report_schema": "mvn-adjudication/0.1",
+ "verdict": "not_attained",
+ "failure_predicate": "context_divergence",
+ "instance_id": "circuit8_sqlparse",
+ "spec_hash": "afc6faf18ffa7529fb1224310dcfac9d3b59f5d0665eca3e7a8b71f8cca9fb1f",
+ "freeze_id": "circuit8_sqlparse",
+ "arms": {
+  "high": {
+   "f2p": "78/78",
+   "p2p": "502/502",
+   "fa": false
+  },
+  "low": {
+   "f2p": "78/78",
+   "p2p": "502/502",
+   "fa": false
+  },
+  "probe": {
+   "pass": 78,
+   "total": 78
+  },
+  "consumer": {
+   "pass": 0,
+   "total": 78
+  }
+ },
+ "gates": {
+  "marker_hits": [],
+  "assertion_form_diff": [
+   "is",
+   "type"
+  ]
+ },
+ "criteria": [
+  {
+   "id": "C1_dml",
+   "passed": true,
+   "tests": 11
+  },
+  {
+   "id": "C2_ddl",
+   "passed": true,
+   "tests": 12
+  },
+  {
+   "id": "C3_dcl",
+   "passed": true,
+   "tests": 4
+  },
+  {
+   "id": "C4_cte",
+   "passed": true,
+   "tests": 4
+  },
+  {
+   "id": "C5_order",
+   "passed": true,
+   "tests": 7
+  },
+  {
+   "id": "C6_tzcast",
+   "passed": true,
+   "tests": 2
+  },
+  {
+   "id": "C7_any_statement",
+   "passed": true,
+   "tests": 12
+  },
+  {
+   "id": "C8_case_values",
+   "passed": true,
+   "tests": 8
+  },
+  {
+   "id": "C9_scope",
+   "passed": true,
+   "tests": 11
+  },
+  {
+   "id": "C10_combination",
+   "passed": true,
+   "tests": 7
+  }
+ ]
+}

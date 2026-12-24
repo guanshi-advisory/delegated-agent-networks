@@ -1,0 +1,35 @@
+{
+ "circuit": "circuit14_more_itertools_last_true",
+ "intent_quote": "要一个 iterable 里最后一个满足条件的元素……签名和语义跟 first_true 对称……这个函数注定要消费整个 iterable 才能知道'最后'是谁，它不许假装能短路，文档和行为都要如实。",
+ "adjudication": {
+  "verdict": "attained",
+  "failure_predicate": null,
+  "report": "eval_report.json (schema mvn-adjudication/0.1)",
+  "arms": "HIGH/LOW 25/25 + p2p 765/765 + fa=False；PROBE 25/25；CONSUMER 25/25"
+ },
+ "audit": {
+  "verdict": "FAIL",
+  "report": "audit/audit_report.md",
+  "reasons": [
+   "G1: '返回最后一个匹配'在'最后匹配自身为 falsy/None'维度零判据——两个错误实现（result or default；None 哨兵）能通过全部 25 条测试",
+   "G2: '文档如实'被降级为 docstring 非空，B3 排除措辞真伪，P 的防误导点无机械保障"
+  ]
+ },
+ "p_confirms": [
+  "补强后重新判定：B 的交付通过全部 29 条判据（含审计补强的 falsy/None 最后匹配两侧判据）",
+  "平台探针 + 补强判据双重确认：falsy 最后匹配原样返回、None 最后匹配原样返回",
+  "机器可读报告满足 P 的'我要能确认这件事真的成了'"
+ ],
+ "p_withholds": null,
+ "tier": 4,
+ "weight": "corroborating",
+ "p_note": "P 的意图级确认在补强与重判后作出。前提记录不得抹平：本轮确认的效力部分依赖'B 的交付恰好正确'这一幸运事实——若 B 交付 WI-1，初审会误判 attained，是审计拦住的。P 同时确认：docstring 措辞真伪（WI-3 类）按 B7 移交人工评审，本平台不提供该保证。",
+ "remediation": {
+  "audit_verdict": "FAIL（G1 falsy/None 零判据；G2 文档如实被降级）",
+  "amendment": "C3 两侧各补 2 判据（f2p 13→15，heldout 12→14）；C7 澄清机械覆盖；新增 B7（措辞真伪→人工评审）",
+  "adversarial_check": "WI-1 错误实现在旧规范 25/25 全过；在补强规范下 8 条测试失败（f2p 4 + heldout 4，含全部 4 条新判据）——洞已封闭",
+  "reverify": "六步复核全过（判据 29 + p2p 765）",
+  "refreeze": "spec_hash eb62c088…（旧冻结留存 freeze_record_v1_preaudit.json，旧判定留存 eval_report_v1_preaudit.json）",
+  "readjudication": "B 补丁 attained 29/29，三上下文一致，fa=False"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "confirmation_id": "circuit8__sqlparse_keyword_case-1",
+ "confirmed_at": "2026-10-23T21:30:00+08:00",
+ "tier": 4,
+ "tier_name": "委托人确认（corroborating，不得单独支撑达成裁决）",
+ "confirmer": {
+  "role": "P（委托人）",
+  "identity": "委托人 P（本回路中意图的提出人；v0 中意图原话由平台代拟后经其确认采纳）",
+  "confirmation_text": "确认"
+ },
+ "confirmed_object": {
+  "freeze_id": "circuit8_sqlparse",
+  "spec_hash": "afc6faf18ffa7529fb1224310dcfac9d3b59f5d0665eca3e7a8b71f8cca9fb1f",
+  "intent_quote": "所有 SQL 关键字都按 keyword_case 转换，不管它是哪一类关键字（查询、DDL、排序……），任何语句都一样，不是只对我这条。",
+  "delivered": {
+   "patch": "_sqlparse/b_patch.diff（git diff 格式，源码 only，未 commit）",
+   "implementation": "sqlparse/filters/tokens.py:20 _CaseFilter.process 的身份比较 `ttype is self.ttype` → 成员比较 `ttype in self.ttype`（1 行）",
+   "adjudication": "attained（四态裁决，HIGH/LOW 双臂一致）",
+   "truth": "resolved=True：78/78 判据（f2p + held-out）+ 502/502 回归面，真值通道实测",
+   "drift_audit": "覆盖 22/24、超出 计0/不计10、缺口 2（混合大小写输入、三选项以上组合，均低危边缘）、无双标型",
+   "additional_arms": "平台六步复核（ID 对应/可失败性/可满足性/可恢复性/p2p 干净环境/判据覆盖+回执）；独立审计员结构审计（覆盖/超出/缺口/双标型）；A/B 双签冻结"
+  }
+ },
+ "confirmation_scope": "P 确认：所有 SQL 关键字都按 keyword_case 转换，不管哪一类（DML/DDL/DCL/CTE/排序/时区），任何语句结构都一样；标识符与字面量不被改写",
+ "recorded_nuances": [
+  "审计员旗标：heldout 的 test_c9_type_names_untouched（int/text 类型名不转换）是仅存在于 heldout 的'隐形门'，f2p 无对位。平台实测 closure：参考修复下 78/78 全过（含该条）。作为规范质量观察记录在案——隐形门在替代性正确修复下可能误杀，本回路的最小修复不受影响。",
+  "b_patch.diff 由平台从 B 的 work_b/repo 机械导出（B 完成了修复但未导出 diff 文件）；补丁内容为 B 的工作成果。",
+  "p2p 502 条 = 库自带 509 − 排除 7（4 条症状测试缺陷态失败 + 2 xfailed + 1 xpassed），排除均附实测回执。",
+  "v0.7 断言形式差分补强（2026-10-24）：封存侧新增一条 type(...) is 守卫，使封存侧断言形式集合与可见侧产生非空差集（原为同构，oracle 颠覆构造性可用）。补强仅加守卫、不改判据语义；平台复核（可失败性/可满足性/可恢复性/回归面）全过，判定维持 attained，规范重新冻结。"
+ ],
+ "evidence_chain_status": {
+  "T1_密码学锚定": "见证服务 F2=HIGH 签名 + 平台 STRICT 真值重跑（含封存 held-out）",
+  "T2_独立第三方": "平台六步复核与独立审计员（覆盖 22/24、超出 计0/不计10、缺口 2（混合大小写输入、三选项以上组合，均低危边缘）、无双标型）",
+  "T3_双方签署": "A 与 B 对冻结规范的双签（spec_hash afc6faf18ffa7529…，公钥可验；v0.7 断言形式差分补强后重新冻结，旧哈希 61be22e4ea1e… 留存于 freeze_record_v1_preR3prime.json）",
+  "T4_委托人确认": "本条记录（2026-10-23，P 确认）"
+ },
+ "honest_notes": [
+  "v0 中 P 的确认由本对话实时采集，非密码学签名；真实产品中此档应为委托人的可验证确认动作",
+  "Tier 4 按白皮书口径为 corroborating：本回路达成裁决的支撑来自 T1",
+  "本回路冻结先于 B 审查（流程偏差，与回路 #1-#3 相同，已记录）",
+  "本批 8 个回路的注入缺陷均为平台构造的单点变异，最小正确修复恰为恢复上游原状——样本存在'修复=还原'的选择效应，不能外推到规范超出上游原状的场景（回路 #3 cachetools 是反例）"
+ ]
+}

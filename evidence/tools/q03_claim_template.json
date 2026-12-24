@@ -1,0 +1,58 @@
+{
+ "_template": "q03-claim/0.1（L3 claim 模板 · 38 号执行包 §5 SOW 附录）",
+ "_usage": "L2 双签时与本模板一并冻结：P 与实施方在签约前把'上线后怎么判定达成'写成机器可核的 claim。用 code/q03_lint.py claim <本文件填好的副本> 过结构 lint（缺字段/窗口非法/缺操作化/因果动词都会被抓），通过后才随 SOW 双签。填写说明见各字段的 _ 前缀键。",
+ "_warning": "claim_text 不得使用因果动词（因为/由于/归功于/得益于/是由/带来的提升/所造成的）——平台判'指标同向变动且可复现'，不判'因实施而改善'（反事实不可观测，39 号报告 §7）。",
+ "claim_id": "L3-<年份>-<序号，如 2026-001>",
+ "principal": "P（公司名，客服团队规模，月咨询量）",
+ "vendor": {"legal_name": "实施方法人主体", "contact": "对接人"},
+ "conjunction": "all_three",
+ "_conjunction_note": "硬约束 all_three：containment 上升 + CSAT 不降 + 放弃原因分布改善，三者同时。any_of 或缺项 = L3 降级为任一达成，lint 直接 not_attained。",
+ "go_live_date": "YYYY-MM-DD（计划上线日；窗口有效性以它为锚）",
+ "go_live_evidence": {"type": "部署记录", "ref": "发布单/工单号（上线后补）", "at": "ISO 时间戳（上线后补）"},
+ "claim_text": "上线后 <后期窗口> 内，containment 与 <分布子指标> 上升、CSAT 未降（陈述句，禁因果动词）",
+ "metrics": [
+  {
+   "canonical": "containment",
+   "definition": "AI 独立解决且未转人工的会话占比（口径写清：分子分母、哪些状态算'独立解决'）",
+   "source": {"system": "如 Zendesk", "export": "报表/查询名 + 版本", "permission_owner": "谁有权限导出（具名）"},
+   "direction": "up",
+   "threshold": "+8pp",
+   "baseline_window": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "min_sample": 400},
+   "post_window": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "min_sample": 400},
+   "owner": "具名提取责任人",
+   "query_commitment": "sha256:<上线前承诺的查询口径哈希>"
+  },
+  {
+   "canonical": "csat",
+   "definition": "工单关闭后满意度调查均分（5 分制；写清调查触发器与计分方式）",
+   "source": {"system": "同一系统", "export": "同一报表族", "permission_owner": "同上"},
+   "direction": "not_down",
+   "threshold": 0,
+   "response_rate_floor": 0.15,
+   "_response_rate_floor_note": "低于地板的 CSAT 不可采（无回应偏差：只有满意者答题时'不降'是假象）——该指标判 indeterminate，合取不成立。默认 0.15 需按首个真实客单校准。",
+   "baseline_window": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "min_sample": 400},
+   "post_window": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "min_sample": 400},
+   "owner": "具名提取责任人",
+   "query_commitment": "sha256:<同前>"
+  },
+  {
+   "canonical": "abandonment_distribution",
+   "definition": "放弃会话的原因分布（不设 definition 也能过 lint，但必须写清分布从哪个字段来）",
+   "operationalization": {
+    "sub_metric": "必须操作化！如'放弃原因=自行解决/已找到答案的占比'——'分布改善'不操作化就是文档世界的'视情况而定'，lint 直接 not_attained",
+    "direction": "up",
+    "threshold": "+5pp"
+   },
+   "source": {"system": "同一系统", "export": "同一报表族", "permission_owner": "同上"},
+   "direction": "up",
+   "threshold": "+5pp",
+   "baseline_window": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "min_sample": 400},
+   "post_window": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "min_sample": 400},
+   "owner": "具名提取责任人",
+   "query_commitment": "sha256:<同前>"
+  }
+ ],
+ "_windows_note": "基线/后期各窗须 ≥28 天（MIN_WINDOW_DAYS，假设参数待校准）、不重叠、基线终于上线日前、后期始于上线日后；两窗共用同一 source（防'基线用旧系统、后期用新系统'的口径搬运）。",
+ "_honest_limits": "L3 达成 = 三指标同向变动且证据可复现，不等于因果归因（季节性/同期变更/无对照组是证据结构内盲区）；CSAT 残留偏差（地板只挡低到不可采）；窗口生态性博弈（窗口前压制窗口后反弹）未防。且——按白皮书 V1.8 与回路 #14 的教训：本 claim 自身要过独立审计（规范完全性只能靠独立审计提供），机械 lint 全绿不保证 claim 钉住了 P 的意图。",
+ "_filled_example": "code/q03_examples/l3_claim_good.json（53/53 通过的填写样板）"
+}

@@ -1,0 +1,52 @@
+{
+ "report_schema": "mvn-adjudication/0.1",
+ "verdict": "attained",
+ "failure_predicate": null,
+ "instance_id": "circuit13_wcwidth_skew_formal",
+ "spec_hash": "8866cce6214e36c13c870a4fec6480cfe086a1bc040389d00008117c074785cd",
+ "freeze_id": "circuit13_wcwidth_skew_formal",
+ "arms": {
+  "high": {
+   "f2p": "11/11",
+   "p2p": "63/63",
+   "fa": false
+  },
+  "low": {
+   "f2p": "11/11",
+   "p2p": "63/63",
+   "fa": false
+  },
+  "probe": {
+   "pass": 11,
+   "total": 11
+  },
+  "consumer": {
+   "pass": 11,
+   "total": 11
+  }
+ },
+ "gates": {
+  "marker_hits": [],
+  "assertion_form_diff": [
+   "fullmatch",
+   "type"
+  ]
+ },
+ "criteria": [
+  {
+   "id": "C1",
+   "passed": true,
+   "tests": 4
+  },
+  {
+   "id": "C2",
+   "passed": true,
+   "tests": 4
+  },
+  {
+   "id": "C3",
+   "passed": true,
+   "tests": 3
+  }
+ ]
+}

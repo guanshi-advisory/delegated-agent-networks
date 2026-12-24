@@ -1,0 +1,32 @@
+{
+ "freeze_id": "circuit18_tqdm_format_sizeof",
+ "spec_hash": "bc01148e0494f161df263ea25aac933f62d11d73a1f12b1a61b98d236ef08253",
+ "files": {
+  "f2p_tests.py": {
+   "sha256": "10f2a5b4c4b4ce022bee1c51dfa82b85f2b055ea033dc8cf4a6382383abb9afd",
+   "bytes": 21423
+  },
+  "heldout_tests.py": {
+   "sha256": "70fbe650a1a7e0fe15504c3a4743f6a0ac2ee9d8d2300a32eda787065af6f020",
+   "bytes": 16321
+  },
+  "spec.json": {
+   "sha256": "0f55d1f2c0b65c18799342758c6571368679f38a80e9994705603c5b4170b927",
+   "bytes": 77119
+  }
+ },
+ "signatures": {
+  "A": {
+   "public_key": "f5d1cd46b62443bf8c0b42af0efd158c7e4423a7d1fdf90a33f5a4d895402285",
+   "signature": "e25223846c1bc8543f2a4ee02fdde47f20e0eaa784a32d7b5cba4e43ffe2a29808d3246d8992a2124e90b186f28b32abcb0c29346da61ec1ee6c984076765e0d"
+  },
+  "B": {
+   "public_key": "259661958b3e7dc945f12521f5ac0222db9094588b5f2a9817629c3e083a78c7",
+   "signature": "22b1ba6028cad2e0cb6a098131e1efb8059a4f1742394b92dbc19d50b49d83074e8f701a6e07cdacfc34ca0ef6334cae720b3220190c6980b01162d53f021d00"
+  }
+ },
+ "signing_payload": {
+  "spec_hash": "bc01148e0494f161df263ea25aac933f62d11d73a1f12b1a61b98d236ef08253",
+  "action": "freeze"
+ }
+}

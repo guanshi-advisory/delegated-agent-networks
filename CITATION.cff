@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you cite this work, please use the metadata below."
+type: report
+title: "Delegated Agent Networks: Theoretical Foundations for Verifiable, Outcome-Driven Agent Collaboration"
+note: "中文题名：委托式智能体网络：可验证、结果驱动式智能体协作的理论基础。中英文两版同步发布；如有歧义，以中文版为准（In case of discrepancy, the Chinese text governs）。"
+version: "2.0.1"
+date-released: "2026-12-24"
+license: "CC-BY-4.0"
+authors:
+  - name: "Guanshi Advisory"
+keywords:
+  - delegated agent networks
+  - verifiable outcome attainment
+  - externalized adjudication
+  - four-valued verdict
+  - incentive compatibility
+  - specification completeness
+  - audit recall
+abstract: >-
+  The unit of analysis for multi-agent networks is not the autonomous agent but the delegation:
+  an identifiable principal sets a purpose and its boundaries; a delegate carries that purpose;
+  and an external adjudication function (Adv) renders a four-valued verdict — attained, partially
+  attained, not attained, or indeterminate — on whether the purpose has been attained, on the
+  basis of tiered evidence. Self-assessment is inadmissible; the indeterminate verdict is a
+  legitimate result. Three citable conclusions, each with its qualifier: rules catch up with
+  structural gaps but not value-domain gaps; adversarial iteration outperforms one-shot final
+  review; the reliability ceiling of the adjudication chain is the recall of the audit, which the
+  audit can neither measure nor improve by itself. The evidence line consists of 18 exploratory
+  delegated circuits (n <= 18) and is not peer-reviewed.

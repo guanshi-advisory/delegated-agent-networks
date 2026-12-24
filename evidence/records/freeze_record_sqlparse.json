@@ -1,0 +1,32 @@
+{
+ "freeze_id": "circuit8_sqlparse",
+ "spec_hash": "afc6faf18ffa7529fb1224310dcfac9d3b59f5d0665eca3e7a8b71f8cca9fb1f",
+ "files": {
+  "f2p_tests.py": {
+   "sha256": "2f943b0c9b20bc8f060ef997547f3afc7cd8ed7450dc611d29bf40cc1d1bc91d",
+   "bytes": 16789
+  },
+  "heldout_tests.py": {
+   "sha256": "3f66f710f6293ddeb43605924b9d0d180ce5b99c69a343a58e5951d85fa78e51",
+   "bytes": 17461
+  },
+  "spec.json": {
+   "sha256": "f584500e4009def2d896b5ac455882a754ed1de2dddd3ca46eedbf5cfc776d65",
+   "bytes": 69467
+  }
+ },
+ "signatures": {
+  "A": {
+   "public_key": "8b2c09e9aaa77e827a77a485ce34ade22129fb426a9214f4c186944608c3071d",
+   "signature": "aa7286c0b6baca5f50e97adf63d686dd45f9ea4950b1c2ecb0209277fffafb6423b3baed2423ab332d6ef71e8e539f4fda71b2b92382ffb1a23f84ff1bd50a03"
+  },
+  "B": {
+   "public_key": "4f3ccec0879e0035bb29d09b3f0addf82b9979c4dca0ffd91fca961536855782",
+   "signature": "21fa5f91d6a0f4afa4ca2e2a8a04ae132c422be7d9bc35b3909837418c5106185735bb95faff3fe394515ba902a62895a680fcd77efb0e6f54a830b771094d0c"
+  }
+ },
+ "signing_payload": {
+  "spec_hash": "afc6faf18ffa7529fb1224310dcfac9d3b59f5d0665eca3e7a8b71f8cca9fb1f",
+  "action": "freeze"
+ }
+}

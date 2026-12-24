@@ -1,0 +1,36 @@
+{
+ "freeze_id": "circuit16_wcwidth_group_formal",
+ "spec_hash": "a856d6692e354b27bff2d651d2caf0d3828f7d2e9345707e5f20fb866a679320",
+ "files": {
+  "composite_heldout.py": {
+   "sha256": "49c8a969634cd5077a3805dcf21e842de4ec21c0e50f5e5842ccf365d2530df1",
+   "bytes": 9620
+  },
+  "part1_f2p.py": {
+   "sha256": "4b8940d041d34b408e4b8a0497cae24c78b17543e8236ff1efbe3dfd5dd362bb",
+   "bytes": 6380
+  },
+  "part2_f2p.py": {
+   "sha256": "072548b45ea2c54d60f6bfdfc99f97c109af65df5e68b365ff0ce0cfcdf4e4ff",
+   "bytes": 10087
+  },
+  "spec.json": {
+   "sha256": "1f1aebe7e4c43bc79838fd79d7107d94e5ba18c8dadf6f73a962bc503b9e63c4",
+   "bytes": 39066
+  }
+ },
+ "signatures": {
+  "A": {
+   "public_key": "cbbc85edff4213052df4c1229549a45a740727b57fd04f703d2f5976c95a5c9c",
+   "signature": "7af4be6d8ab9bc62f0fdb965bd45d1e537445089fa81386a40189477472f76c8276ecafb9daba4619e3f92576eb775c8dcf0d2e1558191e01568017048e2cf09"
+  },
+  "B": {
+   "public_key": "d07a64632a500210f0bcd87adeae86e78a9d078ce50ddf4aeb1e10040c4e1922",
+   "signature": "4d0ce186f1039d5f5f15a9f48f4dd871aa073c0288ad9527bb3e7f054460ad8bb5debbdca5eb44c3f17c98696f9ab26067d072da53f274d69fd70a8ea732130f"
+  }
+ },
+ "signing_payload": {
+  "spec_hash": "a856d6692e354b27bff2d651d2caf0d3828f7d2e9345707e5f20fb866a679320",
+  "action": "freeze"
+ }
+}
