@@ -1,0 +1,36 @@
+# Delegated Agent Networks (委托式智能体网络) V2.0.1
+
+> Guanshi Advisory  |  GSA — A theoretical framework for verifiable, outcome-driven
+> agent collaboration. The unit of analysis is the delegation, not the autonomous
+> agent: an external adjudication function renders a four-valued verdict over
+> tiered evidence. Self-assessment is inadmissible; "indeterminate" is a
+> legitimate result. Published 2026-12-24, DOI 10.5281/zenodo.25608357.
+> Evidence is 18 exploratory delegated circuits (n <= 18), not peer-reviewed.
+> In case of discrepancy between languages, the Chinese text governs.
+
+## Primary sources
+- [Whitepaper (ZH, Markdown, raw)](https://raw.githubusercontent.com/guanshi-advisory/delegated-agent-networks/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md): Chinese final edition, authoritative text.
+- [Whitepaper (EN, Markdown, raw)](https://raw.githubusercontent.com/guanshi-advisory/delegated-agent-networks/main/whitepaper/whitepaper_en_V2.0.1_2026-12-24.md): English full translation.
+- [Whitepaper (ZH, PDF)](https://raw.githubusercontent.com/guanshi-advisory/delegated-agent-networks/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.pdf)
+- [Whitepaper (EN, PDF)](https://raw.githubusercontent.com/guanshi-advisory/delegated-agent-networks/main/whitepaper/whitepaper_en_V2.0.1_2026-12-24.pdf)
+- [DOI / Zenodo record](https://doi.org/10.5281/zenodo.25608357)
+- [Citation metadata (CITATION.cff, raw)](https://raw.githubusercontent.com/guanshi-advisory/delegated-agent-networks/main/CITATION.cff)
+
+## Three citable conclusions (each with its qualifier)
+- [Rules catch up with structural gaps, not value-domain gaps](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-4-7-3): a verdict can only state "correct on probed points + neighborhood probed", not "function correct". Qualifier: n <= 18 exploratory circuits.
+- [Adversarial iteration outperforms one-shot final review](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-4-7-4): the endpoint is not zero gaps, but gaps changing nature from "fixable" to "requiring adjudication". Qualifier: single-circuit paired comparison (n=1 pair).
+- [Reliability ceiling of the adjudication chain is the recall of the audit](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-4-8): recall cannot be measured or improved by the audit itself (~80%, 4/5; denominator unknown; an estimate, not a measurement).
+
+## Core theory and evidence
+- [Proposition 3.1: weak incentive compatibility under adjudicative indeterminacy](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-3-4): conditions (i)-(iv); scope S1 (independent observation surface), S2 (externalized specification completeness); binary vs four-valued toy game 3.1-T.
+- [Four-verdict output](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-3-3): attained / partially attained / not attained / indeterminate; indeterminate is a legal outcome.
+- [Evidence hierarchy](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-3-2): four tiers; self-assessment is inadmissible.
+- [18 delegated circuits (n <= 18, exploratory)](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-4): evidence bundle index at evidence/INDEX.md.
+- [Explicitly NOT claimed](https://github.com/guanshi-advisory/delegated-agent-networks/blob/main/whitepaper/whitepaper_zh_V2.0.1_2026-12-24.md#sec-abstract): the architecture is validated in deployment; liability attribution is resolved; empirical support for economic value.
+
+## Corrections and critique
+- [Open an Issue](https://github.com/guanshi-advisory/delegated-agent-networks/issues) (include file path and paragraph/section number). Critique is welcome over reposting.
+
+## License
+- Documents / reports / protocol text: CC BY 4.0. Code: MIT.
+- The name and marks (Guanshi Advisory / GSA) are not licensed for endorsement.
