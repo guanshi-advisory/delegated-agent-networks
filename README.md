@@ -10,6 +10,13 @@ DOI: [10.5281/zenodo.25608357](https://doi.org/10.5281/zenodo.25608357)
 - English: [Full text](whitepaper/whitepaper_en_V2.0.1_2026-12-24.md) · [PDF](whitepaper/whitepaper_en_V2.0.1_2026-12-24.pdf)
 - 两版如有歧义，以中文为准（In case of discrepancy, the Chinese text governs）。
 
+## 证据口径与反馈（先读这一段）
+
+- **证据边界**：全部实证为 n ≤ 18 的探索性委托回路，**未经同行评审**；「达成（attained）」是机制走通的证据，不是统计有效性的证据。判定语义随类别变化，三类不可混引（见附录 C）。
+- **明确不主张**：架构已被验证；责任归属已解决；为设计的经济价值提供经验支持。
+- **挑错入口**：勘误、复现问题与批评请开 [Issue](https://github.com/guanshi-advisory/delegated-agent-networks/issues)（附文件路径与段落号）。重大问题将记入 `CHANGELOG.md` 并在下一版本修正；本版不原地改动。
+
+
 ## 这份白皮书说什么
 
 它把多智能体网络的分析单位从"自治的智能体"换成一个**委托**：可识别的委托人设定目的与边界，受托人承载其意志，外置的判定函数 Adv 依据分级证据，对"目的是否达成"作出**四态裁决**（达成 / 部分达成 / 未达成 / 不可定）。
