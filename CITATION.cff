@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you cite this work, please use the metadata below."
 type: report
 title: "Delegated Agent Networks: Theoretical Foundations for Verifiable, Outcome-Driven Agent Collaboration"
-note: "中文题名：委托式智能体网络：可验证、结果驱动式智能体协作的理论基础。中英文两版同步发布；如有歧义，以中文版为准（In case of discrepancy, the Chinese text governs）。"
+note: "【已取代，请勿作为当前版本引用】V2.0.1 已被 V3.0（2026-12-28）取代，其核心理论主张（GS 推出外置判定必要性、命题 3.1、四态优于二值）已撤回；本元数据仅对应 v2.0.1 版本 DOI。中文题名：委托式智能体网络：可验证、结果驱动式智能体协作的理论基础。如有歧义，以中文版为准（In case of discrepancy, the Chinese text governs）。"
 version: "2.0.1"
 date-released: "2026-12-24"
 doi: "10.5281/zenodo.25608357"
